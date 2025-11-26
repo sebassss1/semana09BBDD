@@ -1,0 +1,26 @@
+{
+  "nombre": "Dracorfan",
+  "fundador": "Leonis Dracorfan",
+  "fantasma": "La Sombra de Ébano",
+  "jefe": {
+    "nombre": "Aldous Nightshade",
+    "asignatura": "Magia Arcana"
+  },
+  "estudiantes": [
+    {
+      "nombre": "Selena Shade",
+      "curso": 4,
+      "fechaNacimiento": "2007-05-23",
+      "mascota": "Umbra"
+    }, {
+      "nombre": "Theo Blackthorn",
+      "curso": 3,
+      "fechaNacimiento": "2008-10-11"
+    }, {
+      "nombre": "Luna Ashwood",
+      "curso": 5,
+      "fechaNacimiento": "2006-01-17",
+      "mascota": "Mistral"
+    }
+  ]
+}
